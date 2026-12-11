@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eunyeong Kim</title>
+<meta name="description" content="Eunyeong Kim — Aspiring Biomedical Data Scientist at the AGE Lab, Korea University. Bioinformatics, single-cell transcriptomics, AI-assisted image analysis, cancer biology and aging.">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans KR", sans-serif; }
+a { text-decoration: none; } a:hover { text-decoration: underline; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; margin: 0; padding: 0; }
+.news li { display: grid; grid-template-columns: 84px 1fr; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.news time { color: var(--faint); font-size: 14px; font-variant-numeric: tabular-nums; }
+.talks li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.talks .t { font-weight: 500; } .talks .v { color: var(--muted); font-size: 14px; }
+.pub .ptitle { font-weight: 600; } .pub .venue { color: var(--muted); }
+.note { color: var(--faint); font-size: 13px; margin: 8px 0 0; }
+.edu { display: grid; gap: 12px; }
+.edu > div { display: flex; justify-content: space-between; gap: 16px; }
+.edu b { font-weight: 600; } .edu .s { display: block; color: var(--muted); font-size: 15px; }
+.edu .d { color: var(--faint); font-size: 14px; white-space: nowrap; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+.kicker { margin: 0 0 4px; color: var(--faint); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+@media (max-width: 760px) { .edu > div { flex-direction: column; gap: 0; } }
+
+:root { --ink:#1d2025; --muted:#5d6673; --faint:#8a929d; --line:#e6e8eb; --panel:#f7f5f2; --accent:#7a1f2b; --soft:#f4e9eb; --serif: Georgia, "Times New Roman", serif; }
+body { color: var(--ink); background:#fff; } a { color: var(--accent); }
+.layout { display:grid; grid-template-columns: 310px minmax(0,1fr); max-width:1140px; margin:0 auto; }
+aside { position:sticky; top:0; align-self:start; height:100vh; padding:52px 34px 32px; background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; gap:20px; }
+.photo { width:150px; height:150px; border-radius:50%; object-fit:cover; border:4px solid #fff; box-shadow:0 6px 20px rgba(0,0,0,.12); }
+aside h1 { margin:0; font:600 30px/1.15 var(--serif); }
+.tagline { margin:6px 0 0; color:var(--muted); font-size:15px; }
+.affil { margin:0; font-size:15px; line-height:1.5; } .affil span { color:var(--muted); }
+aside .links { display:grid; gap:5px; font-size:15px; }
+.cv-btn { display:block; padding:9px 14px; border-radius:8px; background:var(--accent); color:#fff; font-size:14px; font-weight:600; text-align:center; }
+.cv-btn:hover { text-decoration:none; opacity:.9; }
+.nav { display:grid; gap:4px; border-top:1px solid var(--line); padding-top:16px; font-size:15px; } .nav a { color:var(--ink); }
+main { padding:56px 56px 80px; }
+section { margin:0 0 50px; scroll-margin-top:24px; }
+h2 { margin:0 0 18px; font:600 24px/1.3 var(--serif); }
+h2::after { content:""; display:block; width:36px; height:3px; margin-top:8px; background:var(--accent); }
+p { margin:0 0 12px; } .lead { font-size:18px; font-family: var(--serif); }
+.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.tags li { padding:3px 11px; border-radius:999px; background:var(--soft); color:var(--accent); font-size:13px; font-weight:600; }
+.projects { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.card { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff; }
+.card.has-img { grid-column:1 / -1; } .card figure { margin:0; padding:18px 18px 0; } .card figure img { border-radius:8px; }
+.card .body { padding:18px 22px 20px; } .card h3 { margin:0 0 8px; font:600 19px/1.35 var(--serif); } .card p { color:#33373d; }
+.pub { padding-left:14px; border-left:3px solid var(--accent); }
+footer { color:var(--faint); font-size:13px; border-top:1px solid var(--line); padding-top:16px; }
+@media (max-width:880px) { .layout { grid-template-columns:1fr; } aside { position:static; height:auto; border-right:0; border-bottom:1px solid var(--line); padding:32px 22px; align-items:flex-start; } .nav { display:none; } main { padding:34px 22px 56px; } .projects { grid-template-columns:1fr; } }
+.gallery { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:14px; } .gallery figure { margin:0; } .gallery img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:10px; border:1px solid var(--line); } .gallery figcaption { margin-top:6px; color:var(--muted); font-size:13px; line-height:1.45; }</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+<img class="photo" src="photo.jpg" alt="Portrait of Eunyeong Kim">
+<div><h1>Eunyeong Kim</h1><p class="tagline">Aspiring Biomedical Data Scientist</p></div>
+<p class="affil">Researcher, AGE Lab<br><span>Department of Biotechnology and Bioinformatics, Korea University, Sejong</span></p>
+<ul class="links"><li><a href="mailto:keybio145@gmail.com">Email</a></li><li><a href="https://github.com/keybio145">GitHub</a></li><li><a href="https://www.linkedin.com/in/eunyeongkimbio145">LinkedIn</a></li><li><a href="https://freckle-icon-7b1.notion.site/Eunyeong-Kim-253ce4c22c9580299b81e47d314c7d57">Notion</a></li></ul>
+<a class="cv-btn" href="Eunyeong_Kim_CV.pdf">Download CV (PDF)</a>
+<ul class="nav"><li><a href="#about">About</a></li><li><a href="#news">News</a></li><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#talks">Presentations</a></li><li><a href="#education">Education</a></li><li><a href="#moments">Moments</a></li></ul>
+</aside>
+<main>
+<section id="about"><h2>About</h2><p class="lead">I analyze genetic and biomedical data to understand the causes of age-related diseases.</p><p>I am a researcher at the AGE Lab at Korea University (Prof. Soochi Kim), where I am in the integrated M.S.–Ph.D. program in Biotechnology and Bioinformatics. My earlier research focused on genomic biomarker discovery and machine learning models for cancer diagnosis. I have since extended this data-driven approach to aging research, building AI-assisted tools for tissue image analysis and analyzing single-cell transcriptomic data. I want to study age-related diseases such as cancer, dementia, and sarcopenia.</p><ul class="tags"><li>Bioinformatics</li><li>Genomics</li><li>Single-Cell Transcriptomics</li><li>AI-Assisted Image Analysis</li><li>Cancer Biology</li><li>Aging</li></ul></section>
+<section id="news"><h2>News</h2><ul class="news"><li><time>Dec 2026</time><span>Presented AI-Myotally at the 2026 Korea University Guro Hospital R&amp;D Fair.</span></li><li><time>Nov 2026</time><span>Our method article on AI-Myotally was published in the <em>Journal of Visualized Experiments</em> (co-first author).</span></li><li><time>Nov 2026</time><span>Gave an oral presentation at the 9th Academic Symposium of the Department of Biotechnology and Bioinformatics.</span></li><li><time>Sep 2026</time><span>Started the integrated M.S.–Ph.D. program at Korea University.</span></li><li><time>Sep 2026</time><span>Presented a poster at the 35th International KOGO Annual Conference in Seoul.</span></li></ul></section>
+<section id="research"><h2>Research</h2><div class="projects"><article class="card has-img"><figure><img src="ai-myotally-overview.jpg" alt="AI-Myotally workflow: multichannel immunofluorescence input, Cellpose segmentation, manual mask correction, Random Forest filtering and fiber-type classification, producing morphometry and spatial phenotyping outputs"></figure><div class="body"><p class="kicker">Skeletal muscle aging · Image analysis</p><h3>AI-Myotally</h3><p>An AI-assisted workflow for whole-section analysis of mouse skeletal muscle cross-sections. It combines Cellpose-based myofiber segmentation, interactive mask correction, Random Forest-based filtering of non-myofiber objects, and MyHC-based fiber-type classification to produce per-myofiber morphometric and spatial features, without restricting analysis to selected fields of view.</p><ul class="meta"><li><a href="https://doi.org/10.3791/73893">Paper (JoVE, 2026)</a></li><li><a href="https://github.com/keybio145/AI-Myotally">Analysis code</a></li></ul></div></article><article class="card"><div class="body"><p class="kicker">Cell biology · Image analysis tool</p><h3>GranuloScope</h3><p>A Cellpose-based desktop tool for automated segmentation of stress granules in time-series microscopy images, with configurable image scale and size filters, distributed with a user manual (2026).</p></div></article><article class="card"><div class="body"><p class="kicker">Earlier work · Cancer genomics</p><h3>Splice junctions of tumor-educated platelets for ovarian cancer classification</h3><p>Built SVM, Random Forest, and deep neural network classifiers from platelet RNA-seq splice junction counts, with SHAP-based biomarker selection.</p><ul class="meta"><li>KOGO Winter Symposium, 2023</li></ul></div></article><article class="card"><div class="body"><p class="kicker">Earlier work · Cancer genomics</p><h3>NRXN1 as a prognostic biomarker in colon cancer</h3><p>Linked NRXN1 copy number variation to epithelial–mesenchymal transition and patient survival.</p><ul class="meta"><li>K-BioX Global Summit 8, 2025</li></ul></div></article></div></section>
+<section id="publications"><h2>Publications</h2><div class="pub"><div><strong>Kim, E.</strong>†, Hwang, Y.†, Baek, Y.E., Cho, E.J., Lee, J.H., Kim, S.</div><div class="ptitle">Artificial Intelligence-Assisted Image Analysis of Mouse Skeletal Muscle Histology for Myofiber Morphometry and Aging-Associated Phenotyping.</div><div class="venue"><em>Journal of Visualized Experiments</em> (237), e73893 (2026). <a href="https://doi.org/10.3791/73893">doi:10.3791/73893</a></div></div><p class="note">† Equal contribution</p></section>
+<section id="talks"><h2>Selected Presentations</h2><ul class="talks"><li><div class="t">AI-Myotally: An AI-Assisted Platform for Spatial Phenotyping of Skeletal Muscle Aging</div><div class="v">Poster · 2026 Korea University Guro Hospital R&amp;D Fair, Seoul · Dec 2026</div></li><li><div class="t">AI-Myotally: AI-Assisted Whole-Section Workflow for Single-Myofiber Spatial Phenotyping of Aging Mouse Muscle</div><div class="v">Oral · 9th Academic Symposium, Dept. of Biotechnology and Bioinformatics, Korea University Sejong · Nov 2026</div></li><li><div class="t">AI-Myotally: An AI-Assisted Spatial Phenotyping Platform for Single-Fiber Analysis of Skeletal Muscle Remodeling in Aging and Longevity Research</div><div class="v">Poster · 35th International KOGO Annual Conference, Seoul · Sep 2026</div></li><li><div class="t">NRXN1 as a Prognostic Biomarker: Linking Copy Number Variation to EMT and Survival in Colon Cancer</div><div class="v">Poster · K-BioX Global Summit 8, Suwon · Sep 2025</div></li><li><div class="t">Development of Models for Classifying Ovarian Cancer Using Splice Junction Count from Tumor-Educated Platelets</div><div class="v">Poster · 19th KOGO Winter Symposium, Hongcheon · Feb 2023</div></li></ul></section>
+<section id="education"><h2>Education</h2><div class="edu"><div><span><b>Korea University, Sejong</b><span class="s">Integrated M.S.–Ph.D. Program, Biotechnology and Bioinformatics (Advisor: Prof. Soochi Kim)</span></span><span class="d">2026 – Present</span></div><div><span><b>Handong Global University, Pohang</b><span class="s">B.S., Life Science and AI Convergence (double major), Cum Laude</span></span><span class="d">2020 – 2025</span></div></div></section>
+<section id="moments"><h2>Moments</h2><div class="gallery"><figure><a href="rdfair-2026.jpg"><img src="rdfair-2026.jpg" alt="Eunyeong Kim presenting the AI-Myotally poster on a digital poster display" loading="lazy"></a><figcaption>Poster, 2026 Korea University Guro Hospital R&amp;D Fair · Dec 2026</figcaption></figure><figure><a href="jove-filming.jpg"><img src="jove-filming.jpg" alt="Eunyeong Kim in a lab coat being filmed for the JoVE video article" loading="lazy"></a><figcaption>Filming the JoVE video article on AI-Myotally · Nov 2026</figcaption></figure><figure><a href="symposium-2026.jpg"><img src="symposium-2026.jpg" alt="Eunyeong Kim giving an oral presentation on AI-Myotally at the department academic symposium" loading="lazy"></a><figcaption>Oral presentation, 9th Department Academic Symposium, Korea University Sejong · Nov 2026</figcaption></figure><figure><a href="kogo-2026.jpg"><img src="kogo-2026.jpg" alt="Eunyeong Kim explaining her AI-Myotally poster at the KOGO Annual Conference" loading="lazy"></a><figcaption>Poster, 35th International KOGO Annual Conference, Seoul · Sep 2026</figcaption></figure></div></section>
+<footer>Last updated: December 12, 2026 · Full CV: <a href="Eunyeong_Kim_CV.pdf">PDF</a> · <a href="https://freckle-icon-7b1.notion.site/Eunyeong-Kim-253ce4c22c9580299b81e47d314c7d57">Notion portfolio</a></footer>
+</main>
+</div>
+</body>
+</html>
